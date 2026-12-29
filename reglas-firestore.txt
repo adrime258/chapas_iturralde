@@ -1,0 +1,8 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /salas/{sala}/{tipo}/{ficha} {
+      allow read, write: if sala == 'iturralde-f5f2b06f13a9c3c2d2426bca';
+    }
+  }
+}
